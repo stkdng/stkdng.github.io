@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your Name | Cybersecurity Student & Game Developer</title>
+<meta name="description" content="Portfolio of Your Name: cybersecurity student and game developer based in Sydney.">
+<style>
+  :root {
+    --bg: #0f1115;
+    --surface: #181b22;
+    --border: #272b35;
+    --text: #e8eaed;
+    --muted: #9aa0ab;
+    --accent: #4ade80;
+  }
+  @media (prefers-color-scheme: light) {
+    :root {
+      --bg: #fafafa;
+      --surface: #ffffff;
+      --border: #e3e5e8;
+      --text: #1a1c20;
+      --muted: #5b616b;
+      --accent: #15803d;
+    }
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    line-height: 1.6;
+  }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .wrap { max-width: 960px; margin: 0 auto; padding: 0 20px; }
+
+  /* Nav */
+  nav { border-bottom: 1px solid var(--border); position: sticky; top: 0; background: var(--bg); z-index: 10; }
+  nav .wrap { display: flex; justify-content: space-between; align-items: center; height: 56px; }
+  nav .brand { font-weight: 700; color: var(--text); }
+  nav ul { display: flex; gap: 20px; list-style: none; font-size: 0.95rem; }
+  nav ul a { color: var(--muted); }
+  nav ul a:hover { color: var(--text); text-decoration: none; }
+
+  /* Hero */
+  .hero { padding: 80px 0 56px; }
+  .hero h1 { font-size: clamp(2rem, 5vw, 3rem); line-height: 1.15; margin-bottom: 16px; }
+  .hero p { color: var(--muted); max-width: 600px; font-size: 1.1rem; margin-bottom: 28px; }
+  .btn {
+    display: inline-block; padding: 10px 18px; border-radius: 8px; font-weight: 600;
+    border: 1px solid var(--border); color: var(--text); margin-right: 10px; margin-bottom: 10px;
+  }
+  .btn.primary { background: var(--accent); color: #0b0d10; border-color: var(--accent); }
+  .btn:hover { text-decoration: none; opacity: 0.9; }
+
+  /* Sections */
+  section { padding: 56px 0; border-top: 1px solid var(--border); }
+  section h2 { font-size: 1.5rem; margin-bottom: 8px; }
+  .sub { color: var(--muted); margin-bottom: 32px; }
+
+  /* Project cards */
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 20px; }
+  .card {
+    background: var(--surface); border: 1px solid var(--border); border-radius: 12px;
+    overflow: hidden; display: flex; flex-direction: column;
+  }
+  .card .shot {
+    aspect-ratio: 16 / 9; background: var(--border); display: flex; align-items: center;
+    justify-content: center; color: var(--muted); font-size: 0.85rem; overflow: hidden;
+  }
+  .card .shot img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .card .body { padding: 18px; display: flex; flex-direction: column; gap: 10px; flex: 1; }
+  .card h3 { font-size: 1.1rem; }
+  .card p { color: var(--muted); font-size: 0.95rem; }
+  .role { font-size: 0.9rem; }
+  .role strong { color: var(--text); }
+  .tags { display: flex; flex-wrap: wrap; gap: 6px; }
+  .tags span {
+    font-size: 0.78rem; padding: 2px 10px; border-radius: 999px;
+    border: 1px solid var(--border); color: var(--muted);
+  }
+  .links { margin-top: auto; padding-top: 6px; display: flex; gap: 16px; font-size: 0.92rem; font-weight: 600; }
+
+  /* Skills */
+  .skills { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px; }
+  .skills h4 { font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); margin-bottom: 8px; }
+  .skills p { font-size: 0.97rem; }
+
+  /* Footer */
+  footer { border-top: 1px solid var(--border); padding: 32px 0; color: var(--muted); font-size: 0.9rem; }
+
+  @media (max-width: 560px) { nav ul { gap: 14px; font-size: 0.88rem; } .hero { padding-top: 48px; } }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="brand" href="#top">Your Name</a>
+    <ul>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <h1>Hi, I'm Your Name.<br>I build games and I'm learning to secure software.</h1>
+    <p>Cybersecurity student in Sydney. I make games in Godot, and I like finding out how things work and how they break. Below are a few projects I've built.</p>
+    <a class="btn primary" href="#projects">See my projects</a>
+    <a class="btn" href="https://github.com/stkdng">GitHub</a>
+    <a class="btn" href="YOUR-RESUME.pdf">Resume (PDF)</a>
+  </div>
+</header>
+
+<section id="projects">
+  <div class="wrap">
+    <h2>Projects</h2>
+    <p class="sub">A selection of games and coursework. Each one links to the code or a playable build.</p>
+
+    <div class="grid">
+
+      <!-- PROJECT CARD 1: copy this whole block for each project -->
+      <article class="card">
+        <div class="shot">
+          <!-- Replace with: <img src="images/project1.png" alt="Screenshot of Project One"> -->
+          Screenshot or GIF here
+        </div>
+        <div class="body">
+          <h3>Project One Title</h3>
+          <p>One sentence on what it is and what makes it interesting.</p>
+          <p class="role"><strong>My role:</strong> Solo developer. Design, programming and art.</p>
+          <div class="tags"><span>Godot 4</span><span>GDScript</span><span>Procedural generation</span></div>
+          <div class="links">
+            <a href="https://yourname.itch.io/project-one">Play</a>
+            <a href="https://github.com/stkdng/project-one">Code</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- PROJECT CARD 2 -->
+      <article class="card">
+        <div class="shot">Screenshot or GIF here</div>
+        <div class="body">
+          <h3>Project Two Title</h3>
+          <p>One sentence on what it is and what makes it interesting.</p>
+          <p class="role"><strong>My role:</strong> Solo developer.</p>
+          <div class="tags"><span>Tool</span><span>Language</span></div>
+          <div class="links">
+            <a href="#">Play</a>
+            <a href="#">Code</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- PROJECT CARD 3 (school / group project example) -->
+      <article class="card">
+        <div class="shot">Screenshot or GIF here</div>
+        <div class="body">
+          <h3>Project Three Title</h3>
+          <p>One sentence on what it is and what makes it interesting.</p>
+          <p class="role"><strong>My role:</strong> Team of 6. I handled X and Y.</p>
+          <div class="tags"><span>Tool</span><span>Language</span></div>
+          <div class="links">
+            <a href="#">Code</a>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <h2>Skills</h2>
+    <p class="sub">Things I'm comfortable being asked about.</p>
+    <div class="skills">
+      <div><h4>Languages</h4><p>GDScript, Python, (add yours)</p></div>
+      <div><h4>Tools</h4><p>Godot, Git/GitHub, (add yours)</p></div>
+      <div><h4>Security</h4><p>(Networking basics, Linux, whatever you've covered)</p></div>
+      <div><h4>Other</h4><p>Team leadership, training and supervising staff, customer service</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap">
+    <h2>About</h2>
+    <p class="sub">A short, human paragraph.</p>
+    <p style="max-width:680px">I'm studying cybersecurity at university and build games in my spare time. Before that I worked in hospitality and retail, where I moved up to training and supervising other staff. I'm looking for a role where I can keep learning and be useful to a team. (Rewrite this in your own words.)</p>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <h2>Contact</h2>
+    <p class="sub">Open to junior, part-time and internship roles.</p>
+    <p><a href="mailto:you@example.com">you@example.com</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/YOUR-LINKEDIN">LinkedIn</a> &nbsp;·&nbsp; <a href="https://github.com/stkdng">GitHub</a></p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">© 2026 Your Name</div>
+</footer>
+
+</body>
+</html>
